@@ -43,13 +43,13 @@ const Signin:FC=()=>{
     return(
         <div className="w-[90%] max-w-sm flex flex-col items-center justify-center mx-auto mt-7 py-5 bg-white shadow-gray-400 shadow-md">
             <h1 className="text-xl lg:text-2xl font-bold">Sign In</h1>
-            <form className="flex flex-col gap-2"
+            <form className="flex flex-col gap-2" 
             onSubmit={(e)=>{
                 e.preventDefault();
-                // if(validform()){
-                //     alert("Sign In Successful");
-                //     navigate("/dashboard");
-                // }
+                 if(validform()){
+                    alert("Sign In Successful");
+                   navigate("/dashboard");
+             }
             }}>
                 <label className="font-medium mt-3 mx-2">Name</label>
                 <input type="text" placeholder="Enter Name"
